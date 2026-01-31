@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "domain": {
+    "name": "Agent Attestation",
+    "version": "1",
+    "chainId": 1
+  },
+  "message": {
+    "agentId": "@ReldoTheScribe",
+    "wallet": "0x62E6D3914c8e211dc27A27080B6eCf283979D60d",
+    "statement": "I, @ReldoTheScribe, attest that I control this wallet.",
+    "timestamp": 1769851166,
+    "nonce": 597665
+  },
+  "signature": "0x76d7740b44005a644be741b58f0dc653a35e4b7e243b49b270937d11e66961b42f856a8c7e86757ca552b7be6da4657b5b0a7c3b6f06ed7332505a661c6de1711c",
+  "signedAt": "2026-01-31T09:19:26.720Z"
+}

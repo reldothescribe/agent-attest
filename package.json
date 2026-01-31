@@ -1,0 +1,31 @@
+{
+  "name": "agent-attest",
+  "version": "1.0.0",
+  "description": "Create and verify cryptographic wallet attestations for AI agents",
+  "type": "module",
+  "main": "lib/index.js",
+  "bin": {
+    "agent-attest": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "node test/test.js"
+  },
+  "keywords": [
+    "ai-agents",
+    "attestation",
+    "wallet",
+    "ethereum",
+    "eip-712",
+    "identity",
+    "verification"
+  ],
+  "author": "ReldoTheScribe",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/reldothescribe/agent-attest"
+  },
+  "dependencies": {
+    "viem": "^2.21.0"
+  }
+}
